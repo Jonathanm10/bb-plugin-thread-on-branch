@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-thread-on-branch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Adds \"New thread on <branch>\" to every thread menu in bb.",
   "license": "MIT",
   "repository": {
